@@ -77,40 +77,14 @@ The following figures are taken from the SQL output report:
 - Total employee records analyzed: **2,000,000**
 - Average employee age: approximately **31.41 years**
 - Average experience: approximately **6.47 years**
-- Average salary: approximately **90,181**
+- Average salary: approximately **$90,181**
 - Overall attrition rate: approximately **10.32%**
 - The United Kingdom has the highest employee headcount among the countries shown (**499,659**).
 - The largest age group is **25–34**, with **1,288,038** employees.
 - **Good** is the most common performance rating, representing approximately **50.12%** of records.
 - The report shows hiring counts increasing over much of the period from 2009 to 2025.
 
-*Note: Salary currency is not specified in the supplied report. Values are therefore shown without a currency symbol.*
 
-## Repository Structure
-
-```text
-HR-Data-Analysis-MySQL-PowerBI/
-│
-├── data/
-│   ├── raw/                  # Original dataset (not committed if large/restricted)
-│   └── cleaned/              # Cleaned dataset (optional)
-│
-├── sql/
-│   ├── 01_data_quality_checks.sql
-│   ├── 02_data_cleaning.sql
-│   └── 03_hr_eda_queries.sql
-│
-├── powerbi/
-│   └── HR_Dashboard.pbix     # Power BI dashboard file
-│
-├── reports/
-│   └── HR_Data_Analysis.pdf  # SQL output report
-│
-├── images/
-│   └── dashboard.png         # Dashboard preview image
-│
-├── .gitignore
-└── README.md
 ```
 
 ## Dashboard
@@ -123,14 +97,6 @@ Once added, you can display the dashboard preview here:
 ![HR Dashboard](images/dashboard.png)
 ```
 
-## How to Use This Project
-
-1. Clone or download this repository.
-2. Import the permitted HR dataset into MySQL.
-3. Run the SQL scripts in the order shown in the `sql/` folder.
-4. Open the `.pbix` file in Power BI Desktop.
-5. If required, update the data-source connection to your local MySQL database.
-6. Refresh the dashboard to load the data.
 
 ## Project Objective
 
