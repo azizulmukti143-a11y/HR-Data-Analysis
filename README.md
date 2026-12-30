@@ -21,7 +21,6 @@ Based on the initial dataset summary:
 - **Missing values:** 3,333 in `Performance_Rating` and 189,322 in `Experience_Years`
 - **Data quality issues:** Negative values were identified in salary and experience columns.
 
-The PDF report contains the SQL query outputs and analysis results. The original dataset is not included in this repository by default; add it to `data/raw/` only if you are permitted to share it.
 
 ## Project Workflow
 
@@ -85,17 +84,6 @@ The following figures are taken from the SQL output report:
 - The report shows hiring counts increasing over much of the period from 2009 to 2025.
 
 
-```
-
-## Dashboard
-
-Add a screenshot of your Power BI dashboard to `images/dashboard.png` and the Power BI file to `powerbi/HR_Dashboard.pbix`.
-
-Once added, you can display the dashboard preview here:
-
-```markdown
-![HR Dashboard](images/dashboard.png)
-```
 
 
 ## Project Objective
